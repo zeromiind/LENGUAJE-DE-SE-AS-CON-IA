@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Señas IA - Reconocimiento de Lenguaje de Señas</title>
+
+    <link rel="stylesheet" href="estilos.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Barra de navegación -->
+    <header class="navbar">
+        <div class="logo">
+            <!-- Logo -->
+            <i data-lucide="hand" class="icon-principal"></i>
+            <h1>Señas IA</h1>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="container">
+
+        <section class="introduccion">
+            <h2>Reconocimiento de Lenguaje de Señas</h2>
+            <p>Utiliza tu cámara para reconocer una seña en tiempo real.</p>
+        </section>
+
+        <!-- Área de reconocimiento -->
+        <section class="reconocimiento">
+
+            <!-- Panel de cámara -->
+            <div class="panel">
+                <div class="panel-header">
+                    <!-- Cámara -->
+                    <i data-lucide="camera" class="icon-principal"></i>
+                    <h3>Cámara</h3>
+                </div>
+
+                <div class="camera-area">
+                <video id="video" autoplay playsinline></video>
+                <p id="camera-message">La cámara se mostrará aquí</p>
+                <button id="btn-camera">
+                    <i data-lucide="video" class="icon-extra"></i>
+                    Activar cámara  
+                </button>
+                </div>
+            </div>
+
+            <!-- Panel de resultados -->
+            <div class="panel">
+                <div class="panel-header">
+                    <!-- Resultado -->
+                    <i data-lucide="star" class="icon-principal"></i>
+                    <h3>Resultado</h3>
+                </div>
+
+                <div class="result-area">
+                    <h3>Seña detectada:</h3>
+                    <div class="result">
+                        Ejemplo
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Información del proyecto -->
+        <section class="features" id="acerca">
+
+            <article class="feature">
+                <!-- Inclusión -->
+                <i data-lucide="handshake" class="icon-secundary"></i>
+                <div>
+                    <h3>Inclusión</h3>
+                    <p>Tecnología para una comunicación sin barreras.</p>
+                </div>
+            </article>
+
+            <article class="feature">
+                <!-- Inteligencia artificial -->
+                <i data-lucide="cpu" class="icon-secundary"></i>
+                <div>
+                    <h3>Inteligencia Artificial</h3>
+                    <p>Reconocimiento avanzado de señas.</p>
+                </div>
+            </article>
+
+            <article class="feature">
+                <!-- Accesibilidad -->
+                <i data-lucide="accessibility" class="icon-secundary"></i>
+                <div>
+                    <h3>Accesibilidad</h3>
+                    <p>Un mundo más accesible para todos.</p>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer id="contacto">
+        <p>Señas IA - Sistema de reconocimiento de lenguaje de señas</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+    <script src="script.js"></script><script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+
+<script src="script.js"></script>
+
+<script>
+    console.log("TensorFlow:", typeof tf);
+    console.log("Teachable Machine:", typeof tmImage);
+
+    lucide.createIcons();
+</script>
+</body>
+</html>
+
+    <script>
+        console.log("TensorFlow:", typeof tf);
+        console.log("Teachable Machine:", typeof tmImage);
+
+        lucide.createIcons();
+    </script>
+</body>
+</html>
