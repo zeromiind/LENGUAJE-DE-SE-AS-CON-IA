@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Señas IA - Reconocimiento de Lenguaje de Señas</title>
 
-    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="estilos.css?v=7">
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
@@ -59,9 +59,11 @@
 
                 <div class="result-area">
                     <h3>Seña detectada:</h3>
-                    <div class="result">
-                        Ejemplo
-                    </div>
+                    <div class="result">Inicie la cámara</div>
+                    <button id="btn-stop" type="button" hidden>
+                        <i data-lucide="video-off" class="icon-extra"></i>
+                        Detener cámara
+                    </button>
                 </div>
             </div>
 
@@ -107,20 +109,7 @@
 
     <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
     <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
-    <script src="script.js"></script><script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
-
-<script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
-
-<script src="script.js"></script>
-
-<script>
-    console.log("TensorFlow:", typeof tf);
-    console.log("Teachable Machine:", typeof tmImage);
-
-    lucide.createIcons();
-</script>
-</body>
-</html>
+    <script src="script.js?v=8"></script>
 
     <script>
         console.log("TensorFlow:", typeof tf);
